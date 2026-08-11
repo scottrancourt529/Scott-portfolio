@@ -41,6 +41,26 @@ Backend Repo
 
 Portfolio Repo (this one)
 
+⭐ New Featured Project: Image‑to‑PDF Converter
+A fast, fully offline browser application that converts images into a single PDF file — with drag‑and‑drop support, reordering, quality settings, margins, and page size controls. All processing happens locally in the browser; nothing is uploaded.
+
+🔗 Live Demo
+App: https://image-to-pdf-online.onrender.com
+
+🧰 Tech Stack
+JavaScript
+
+PDF‑Lib
+
+Custom drag‑and‑drop UI components
+
+Fully client‑side (no backend required)
+
+Render static deployment
+
+📐 Architecture Overview
+Browser → Local JS Processing → PDF‑Lib → Downloadable PDF
+
 Education
 Anne Arundel Community College (AACC)  
 Computer Science Transfer Major
